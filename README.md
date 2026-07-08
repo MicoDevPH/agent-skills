@@ -16,7 +16,7 @@ Grades a Tailwind CSS v4 project against best practices, producing a structured 
 ## Installation
 
 ```bash
-git clone https://github.com/mokusei17/agent-skills.git
+git clone https://github.com/MicoDevPH/agent-skills.git
 
 # Add the skill to opencode:
 cp -r agent-skills/tailwind-v4-grader ~/.agents/skills/
