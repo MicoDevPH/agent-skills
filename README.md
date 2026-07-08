@@ -15,14 +15,20 @@ Grades a Tailwind CSS v4 project against best practices, producing a structured 
 
 ## Installation
 
+### One-liner (recommended)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/MicoDevPH/agent-skills/main/install.sh | bash
+```
+
+### Manual
+
 ```bash
 git clone https://github.com/MicoDevPH/agent-skills.git
-
-# Add the skill to opencode:
 cp -r agent-skills/tailwind-v4-grader ~/.agents/skills/
 ```
 
-Then restart opencode or reload your config. The skill will be triggered automatically when you ask to audit, review, or grade a Tailwind v4 project.
+Restart opencode or reload your config. The skill will be triggered automatically when you ask to audit, review, or grade a Tailwind v4 project.
 
 ## License
 
