@@ -1,0 +1,59 @@
+{
+  "skill_name": "tailwind-v4-grader",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Grade this Tailwind v4 project at C:\\Users\\Dell\\.agents\\skills\\tailwind-v4-grader\\evals\\files\\exemplary-v4 for best practices compliance. Give me a letter grade, per-category breakdown, and improvement plan. The project uses OKLCH colors in @theme, proper component extraction with cn(), container queries, and dark mode with the variable-override pattern.",
+      "expected_output": "A grade report reflecting score in the A-/B+ range, recognizing proper OKLCH usage, CSS-first config, good component extraction, dark mode pattern, container queries, and only minor suggestions.",
+      "files": ["evals/files/exemplary-v4"],
+      "expectations": [
+        "Overall letter grade is A- or higher (>= 90/100)",
+        "Report references OKLCH colors",
+        "Report references container queries or @container",
+        "Report references @custom-variant or dark mode",
+        "Report includes a per-category scorecard/breakdown",
+        "Report includes an improvement plan with phases",
+        "Report correctly identifies the dark mode gap (tokens defined but not fully wired)",
+        "Report notes that @apply usage is minimal or zero",
+        "Color System score is >= 13/15",
+        "Configuration score is >= 13/15 (CSS-first config properly detected)"
+      ]
+    },
+    {
+      "id": 1,
+      "prompt": "Grade this Tailwind v4 project at C:\\Users\\Dell\\.agents\\skills\\tailwind-v4-grader\\evals\\files\\frankenstein-v4 for best practices compliance. It was migrated from v3 but still has some half-baked patterns. Give me a letter grade, per-category breakdown, and improvement plan.",
+      "expected_output": "A grade report reflecting score in the C+/C range, identifying the dual config (JS + @theme), hex colors, no prettier plugin, no cn(), legacy shadow utilities, and providing a phased improvement plan.",
+      "files": ["evals/files/frankenstein-v4"],
+      "expectations": [
+        "Overall letter grade is in C range (70-79/100)",
+        "Report mentions the dual config system (@config or tailwind.config.js)",
+        "Report identifies hex colors instead of OKLCH as an issue",
+        "Report includes a per-category scorecard/breakdown",
+        "Report includes an improvement plan with phases",
+        "Report correctly identifies missing prettier-plugin-tailwindcss",
+        "Report flags that @apply usage is zero or minimal",
+        "Configuration score is < 13/15 (dual config detected)",
+        "Color System score is < 13/15 (hex colors)",
+        "v4 Migration score is < 10/10 (deprecated patterns)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Grade this Tailwind v4 project at C:\\Users\\Dell\\.agents\\skills\\tailwind-v4-grader\\evals\\files\\poor-v4 for best practices compliance. It's badly structured. Give me a letter grade, per-category breakdown, and improvement plan.",
+      "expected_output": "A grade report reflecting score in the D/F range, identifying heavy @apply abuse, legacy @tailwind directives, JS config, hex colors, dynamic class construction, no dark mode, no component extraction, and providing a phased improvement plan.",
+      "files": ["evals/files/poor-v4"],
+      "expectations": [
+        "Overall letter grade is D or F (< 70/100)",
+        "Report mentions @apply abuse or heavy @apply usage",
+        "Report identifies legacy @tailwind directives",
+        "Report identifies dynamic class construction or template literal classes",
+        "Report identifies missing @theme or CSS-first config",
+        "Report mentions tailwind.config.js as a v3 pattern",
+        "Report includes a per-category scorecard/breakdown",
+        "Report includes an improvement plan with phases",
+        "Configuration score is < 5/15 (legacy directives)",
+        "Dark Mode score is 0/10 (no dark mode support)"
+      ]
+    }
+  ]
+}

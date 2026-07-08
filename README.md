@@ -1,0 +1,29 @@
+# agent-skills
+
+A collection of skills for [opencode](https://opencode.ai).
+
+## Skills
+
+### tailwind-v4-grader
+
+Grades a Tailwind CSS v4 project against best practices, producing a structured scorecard with:
+
+- **Letter grade** (A+ through F, mapped to 0–100)
+- **Per-category scores** across 8 categories (Color System, Configuration, Component Extraction, Class Organization, Responsive Design, Performance, Dark Mode, v4 Migration Readiness)
+- **Prioritized issues** (HIGH / MED / LOW)
+- **Improvement plan** with concrete steps organized in phases
+
+## Installation
+
+```bash
+git clone https://github.com/<your-username>/agent-skills.git
+
+# Add the skill to opencode:
+cp -r agent-skills/tailwind-v4-grader ~/.agents/skills/
+```
+
+Then restart opencode or reload your config. The skill will be triggered automatically when you ask to audit, review, or grade a Tailwind v4 project.
+
+## License
+
+MIT
