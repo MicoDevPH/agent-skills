@@ -1,6 +1,8 @@
 # agent-skills
 
-A collection of skills for [opencode](https://opencode.ai).
+Agent skills you can use with any AI coding assistant — [opencode](https://opencode.ai), Claude Code, Cursor, Windsurf, and others.
+
+A skill is a markdown file (`SKILL.md`) that instructs an AI agent how to perform a specific task. Just share the file with your agent and it will follow the workflow.
 
 ## Skills
 
@@ -29,6 +31,10 @@ cp -r agent-skills/tailwind-v4-grader ~/.agents/skills/
 ```
 
 Restart opencode or reload your config. The skill will be triggered automatically when you ask to audit, review, or grade a Tailwind v4 project.
+
+### Using with other agents
+
+Copy the contents of `tailwind-v4-grader/SKILL.md` into your prompt, or point your agent to the file. The workflow is self-contained and agent-agnostic.
 
 ## License
 
