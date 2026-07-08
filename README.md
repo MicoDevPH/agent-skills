@@ -30,7 +30,7 @@ git clone https://github.com/MicoDevPH/agent-skills.git
 cp -r agent-skills/tailwind-v4-grader ~/.agents/skills/
 ```
 
-Restart opencode or reload your config. The skill will be triggered automatically when you ask to audit, review, or grade a Tailwind v4 project.
+For opencode: restart or reload your config. For other agents: reference the SKILL.md file in your prompt or agent instructions. The skill triggers when you ask to audit, review, or grade a Tailwind v4 project.
 
 ### Using with other agents
 
